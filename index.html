@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gayathri Bujji | Portfolio</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for Professional Typography (Serif + Sans-Serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header & Navigation Bar -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Gayathri Bujji</a>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Experience & Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section (Home) -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Hello, I'm <span class="highlight">Gayathri Bujji</span></h1>
+                <!-- Typing animation target -->
+                <h2 class="hero-subtitle"><span id="typewriter"></span><span class="cursor">|</span></h2>
+                <a href="#" class="btn btn-primary" id="download-btn">
+                    <i class="fas fa-download"></i> Download Resume
+                </a>
+            </div>
+            <div class="hero-image">
+                <!-- Profile Image Placeholder -->
+                <img src="https://via.placeholder.com/400x400/d2b48c/ffffff?text=Profile+Image" alt="Gayathri Bujji" class="profile-img">
+            </div>
+        </div>
+        <!-- Decorative subtle leaves -->
+        <div class="leaf leaf-1"><i class="fas fa-leaf"></i></div>
+        <div class="leaf leaf-2"><i class="fas fa-leaf"></i></div>
+        <div class="leaf leaf-3"><i class="fas fa-leaf"></i></div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Welcome to my portfolio! I am a passionate and dedicated individual, always eager to learn and explore new technologies. My journey in the tech world is driven by curiosity and a desire to build meaningful solutions.</p>
+                    <p>Beyond academics and coding, I have a variety of interests that keep me creative and balanced:</p>
+                    <!-- Interests with icons -->
+                    <div class="interests">
+                        <div class="interest-item card">
+                            <i class="fas fa-film"></i>
+                            <span>Movies</span>
+                        </div>
+                        <div class="interest-item card">
+                            <i class="fas fa-utensils"></i>
+                            <span>Cooking</span>
+                        </div>
+                        <div class="interest-item card">
+                            <i class="fas fa-palette"></i>
+                            <span>Painting</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education section bg-light" id="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h3 class="timeline-title">Bachelor of Technology — Computer Science & Engineering (77%)</h3>
+                        <p class="timeline-subtitle">Mohan Babu University</p>
+                        <p class="timeline-text">Currently pursuing my B.Tech degree with a strong foundation in web and app development, team leadership, and problem-solving.</p>
+                    </div>
+                </div>
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h3 class="timeline-title">Intermediate (12th Grade) (76%)</h3>
+                        <p class="timeline-subtitle">Narayana Junior College</p>
+                        <p class="timeline-text">Completed higher secondary education with a focus on core science subjects.</p>
+                    </div>
+                </div>
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h3 class="timeline-title">Secondary School Certificate (10th Grade) (77%)</h3>
+                        <p class="timeline-subtitle">Bharatiya Vidya Bhavan</p>
+                        <p class="timeline-text">Completed secondary education with excellent academic performance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-container">
+                <!-- Technical Skills -->
+                <div class="skills-category card">
+                    <h3 class="skills-title">Technical Skills</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>HTML/CSS & App Dev</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Java & Python</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>MySQL & Databases</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 75%;"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Soft Skills -->
+                <div class="skills-category card">
+                    <h3 class="skills-title">Soft Skills</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Communication</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 95%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Teamwork</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Problem Solving</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section bg-light" id="projects">
+        <div class="container">
+            <h2 class="section-title">Experience & Projects</h2>
+            <div class="projects-grid">
+                <!-- Experience -->
+                <div class="project-card card">
+                    <div class="project-content">
+                        <h3 class="project-title">Web Development Trainee (Intern)</h3>
+                        <p class="project-desc" style="font-weight: 600; color: var(--primary-color);">Boston Nex Tech</p>
+                        <p class="project-desc">Gained hands-on experience in professional web development workflows. Designed responsive front-end components and collaborated to troubleshoot and optimize applications.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Web Dev</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 1 -->
+                <div class="project-card card">
+                    <div class="project-content">
+                        <h3 class="project-title">Farmers App</h3>
+                        <p class="project-desc">A digital platform assisting farmers with accessing agricultural resources. Designed a user-friendly interface bridging the gap between agricultural needs and technology.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>Web Technologies</span>
+                        </div>
+                        <a href="#" class="btn btn-outline"><i class="fab fa-github"></i> View Code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="contact-container">
+                <div class="contact-info card">
+                    <h3>Get In Touch</h3>
+                    <p>Feel free to reach out to me for any collaborations, opportunities, or just to say hi!</p>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:gayathribujji2510@gmail.com">gayathribujji2510@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+910000000000">+91 000 000 0000</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-container card">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                            <small class="error-msg"></small>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                            <small class="error-msg"></small>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                            <small class="error-msg"></small>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Gayathri Bujji. All Rights Reserved.</p>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
